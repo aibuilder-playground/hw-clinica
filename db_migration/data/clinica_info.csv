@@ -1,0 +1,2 @@
+id,nombre,rnc,direccion,telefono,fecha_exportacion,version_export,nota
+1,Clínica de Juan,1-31-45678-9,"Calle Duarte #45, Nagua, María Trinidad Sánchez",809-584-2200,2026-08-12,1.0,"Export completo del sistema legacy. Los datos vienen anidados: cada paciente trae sus citas, y cada cita completada trae su factura con el detalle de servicios."

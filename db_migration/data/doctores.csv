@@ -1,0 +1,11 @@
+doctor_id,nombre_completo,especialidad,numero_licencia,tarifa_consulta,anos_experiencia,activo,fecha_ingreso
+1,Dra. Yokasta Martínez Santana,Medicina General,EXQ-20000,1200.0,7,True,2017-01-17
+2,Dr. Julio Rodríguez Ramírez,Pediatría,EXQ-20137,1500.0,21,True,2020-09-07
+3,Dra. Clara Santana Castillo,Cardiología,EXQ-20274,3500.0,17,True,2017-05-27
+4,Dr. Rafael Peña Grullón,Dermatología,EXQ-20411,2200.0,14,True,2016-09-08
+5,Dr. Julio Vásquez Castillo,Ginecología,EXQ-20548,2500.0,8,True,2018-10-24
+6,Dr. Francisco Lantigua Martínez,Ortopedia,EXQ-20685,2800.0,24,True,2022-11-02
+7,Dra. Rosa Tavárez Ramírez,Oftalmología,EXQ-20822,2000.0,25,True,2021-11-18
+8,Dra. Rosa Almonte Batista,Psicología,EXQ-20959,1800.0,27,False,2017-08-10
+9,Dra. Ana Then Guzmán,Medicina General,EXQ-21096,1200.0,27,True,2016-04-11
+10,Dra. Massiel Castillo Then,Pediatría,EXQ-21233,1500.0,18,True,2021-07-09

@@ -1,0 +1,6 @@
+seguro_id,nombre,cobertura_pct,requiere_autorizacion
+1,ARS Humano,80,True
+2,ARS Palic,70,True
+3,ARS Senasa,60,False
+4,ARS Universal,75,True
+5,ARS Mapfre,65,False

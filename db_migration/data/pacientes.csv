@@ -1,0 +1,49 @@
+paciente_id,cedula,nombre_completo,genero,fecha_nacimiento,telefono,email,ciudad,tipo_sangre,seguro_id,numero_afiliado,fecha_registro
+100,068-9131443-1,Clara Frías Vásquez,F,1989-10-17,809-791-4730,clara23@correo.do,Nagua,AB+,3,AF911602,2024-12-09
+101,068-5038268-6,Carlos De la Cruz Polanco,M,2018-10-15,809-717-4621,carlos96@correo.do,Puerto Plata,O+,3,AF308785,2025-03-06
+102,039-3586481-5,Francisco Santana Núñez,M,1950-03-25,809-295-4386,francisco94@correo.do,Santo Domingo,O+,1,AF453462,2025-07-30
+103,059-2711356-6,Rosa Castillo Espinal,F,1953-02-19,809-809-9055,,Santo Domingo,AB+,2,AF470827,2025-10-09
+104,037-5730404-2,Julio Guzmán Castillo,M,1994-08-09,809-776-1793,julio67@correo.do,Santo Domingo,O+,5,AF469256,2024-02-24
+105,088-4950147-2,Elena Almonte Santana,F,1962-01-28,809-706-9782,,Cabrera,O+,3,AF639101,2025-12-19
+106,061-7780677-6,Ramón Santana Bonilla,M,1991-08-24,809-339-4686,ramón95@correo.do,Santo Domingo,AB+,2,AF243909,2025-05-29
+107,060-8394948-7,Luis Santana Encarnación,M,1976-01-24,809-218-4405,luis88@correo.do,Salcedo,B+,3,AF497808,2025-06-15
+108,052-9651840-1,Altagracia Bonilla Then,F,1977-07-02,809-257-5928,altagracia44@correo.do,Puerto Plata,O-,3,AF247958,2025-11-17
+109,073-3268063-1,Julio Reyes Marte,M,1984-12-21,809-299-3829,,Salcedo,A+,4,AF213321,2024-03-13
+110,077-5541009-7,Franklin Ureña Peña,M,2009-01-01,809-785-7877,,Moca,AB+,1,AF187763,2025-08-19
+111,099-1780987-7,Ramón Ramírez Contreras,M,2000-08-24,809-860-4512,,Cabrera,O-,2,AF648118,2024-05-25
+112,045-3648278-6,Yeison Guzmán Then,M,2002-06-20,809-740-6112,yeison24@correo.do,Santiago,O-,3,AF610596,2024-08-22
+113,063-6560631-7,Rafael Peña Peña,M,1955-01-01,809-393-8016,rafael63@correo.do,Río San Juan,B+,2,AF968433,2023-12-14
+114,093-9725889-3,Ivelisse Contreras Tavárez,F,1968-08-25,809-406-8293,ivelisse16@correo.do,Cabrera,O+,,,2024-11-10
+115,078-6108950-3,Francisco Pérez Castillo,M,1989-07-09,809-358-8058,,Santo Domingo,A-,,,2024-02-10
+116,070-4086710-3,Héctor Then Frías,M,1974-06-18,809-487-9930,,Salcedo,B-,5,AF925542,2024-10-08
+117,077-7708087-5,Ariel Bonilla Espinal,M,2007-11-23,809-438-9257,ariel48@correo.do,San Francisco de Macorís,AB+,,,2024-07-30
+118,086-1462606-9,Nathalie De la Cruz Encarnación,F,2007-07-12,809-253-1542,nathalie53@correo.do,Salcedo,AB+,3,AF224210,2025-09-15
+119,086-4762628-6,Wilson Batista Bonilla,M,1974-11-13,809-793-8051,wilson32@correo.do,Salcedo,AB-,3,AF435453,2023-12-07
+120,041-2916699-7,Wendy Fernández Pérez,F,1994-05-17,809-842-6160,wendy22@correo.do,Puerto Plata,O-,,,2023-10-02
+121,098-4508166-7,Mercedes Then Guzmán,F,2013-08-17,809-628-2595,,La Vega,A+,3,AF915599,2024-01-17
+122,065-8579726-2,Juan Tavárez Encarnación,M,1954-03-26,809-782-2541,juan30@correo.do,Nagua,AB-,5,AF269246,2025-03-26
+123,096-8791364-3,Wendy Bonilla Rodríguez,F,1991-10-15,809-456-5803,wendy53@correo.do,San Francisco de Macorís,AB+,4,AF995884,2025-03-02
+124,047-6327930-7,Rafael Then Bonilla,M,1977-09-01,809-259-1894,rafael36@correo.do,Moca,B+,5,AF502060,2024-10-12
+125,083-3563744-2,Mercedes Vásquez Núñez,F,1948-06-24,809-894-8504,mercedes58@correo.do,La Vega,O-,,,2024-12-21
+126,070-8680786-2,Ana Tavárez Encarnación,F,1984-06-03,809-497-9237,,Santo Domingo,AB-,2,AF175497,2025-08-29
+127,098-4871220-7,Paola Lantigua Reyes,F,1984-04-02,809-628-6488,,Santo Domingo,O-,2,AF791680,2026-02-22
+128,080-1622272-5,Carlos Espinal Almonte,M,1970-06-05,809-486-3824,carlos59@correo.do,Moca,O+,2,AF705764,2025-05-20
+129,098-6770306-3,Wendy Grullón Batista,F,1985-04-23,809-602-3469,wendy30@correo.do,Santo Domingo,B-,2,AF506194,2024-02-22
+130,052-6984082-9,Esperanza Martínez Marte,F,1994-03-20,809-818-2694,,Río San Juan,AB+,4,AF586942,2024-10-11
+131,066-4320118-3,Franklin Lantigua Ureña,M,1960-07-16,809-478-7210,franklin30@correo.do,Santiago,B-,1,AF978885,2023-10-02
+132,084-5638162-9,Esperanza De la Cruz Lantigua,F,1965-10-04,809-247-5389,,La Vega,B+,1,AF144304,2024-08-25
+133,072-5337820-3,Ariel Then Fernández,M,1994-10-18,809-488-5242,ariel88@correo.do,Nagua,AB+,4,AF888304,2024-04-19
+134,037-5530243-2,Wendy Espinal Fernández,F,1950-04-09,809-327-9461,wendy15@correo.do,Moca,AB-,2,AF468374,2023-10-17
+135,038-3484960-4,Manuel Batista Fernández,M,2011-09-18,809-387-4897,manuel57@correo.do,Santiago,B+,1,AF477938,2025-10-10
+136,093-2749968-8,Paola Marte Grullón,F,1986-01-05,809-363-3885,paola80@correo.do,Cabrera,B-,,,2023-09-14
+137,040-6172076-3,Elena Ramírez Then,F,1980-04-28,809-751-1709,elena34@correo.do,Moca,AB-,2,AF756960,2023-11-29
+138,075-6568982-7,Paola Rodríguez Grullón,F,1982-10-14,809-549-1166,paola27@correo.do,Puerto Plata,A+,2,AF185319,2024-09-15
+139,096-8951452-2,Altagracia De la Cruz Tavárez,F,1997-05-07,809-547-3569,,Cabrera,AB-,2,AF813131,2025-01-01
+140,046-6000242-6,Héctor Guzmán Encarnación,M,1988-12-17,809-559-7260,héctor24@correo.do,Cabrera,AB-,4,AF453250,2025-01-28
+141,057-5291156-2,María Bonilla Vásquez,F,1994-08-13,809-505-4660,maría60@correo.do,Santo Domingo,B+,4,AF187598,2026-01-01
+142,082-5035124-5,Francisco Reyes Frías,M,2001-07-28,809-278-4985,francisco26@correo.do,Cabrera,A-,5,AF321985,2023-12-03
+143,083-3558594-1,Ivelisse Almonte De la Cruz,F,2009-09-18,809-290-9919,ivelisse99@correo.do,Santo Domingo,A-,,,2025-10-26
+144,099-6639057-7,José Encarnación Encarnación,M,1950-05-18,809-205-7076,josé37@correo.do,La Vega,B+,4,AF239646,2024-04-28
+145,034-1557403-1,Yokasta Encarnación Tavárez,F,1982-02-20,809-685-2714,yokasta22@correo.do,Cabrera,O-,3,AF837423,2025-03-11
+146,043-4516792-9,Clara Rodríguez Santana,F,1977-09-11,809-632-1451,clara80@correo.do,Santo Domingo,A-,1,AF465807,2024-01-28
+147,050-7307616-9,Katherine Then Bonilla,F,1975-07-04,809-805-1931,katherine81@correo.do,Río San Juan,B+,,,2023-12-13

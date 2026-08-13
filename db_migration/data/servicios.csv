@@ -1,0 +1,13 @@
+codigo,descripcion,precio_lista,categoria
+SRV-001,Consulta general,1200.0,consulta
+SRV-002,Consulta especializada,2500.0,consulta
+SRV-003,Chequeo de rutina,1800.0,consulta
+SRV-004,Analítica de sangre,950.0,laboratorio
+SRV-005,Perfil lipídico,1400.0,laboratorio
+SRV-006,Urocultivo,850.0,laboratorio
+SRV-007,Radiografía,2100.0,imagenes
+SRV-008,Sonografía abdominal,3200.0,imagenes
+SRV-009,Electrocardiograma,2600.0,procedimiento
+SRV-010,Curación de herida,700.0,procedimiento
+SRV-011,Aplicación de vacuna,600.0,procedimiento
+SRV-012,Terapia psicológica,1800.0,terapia

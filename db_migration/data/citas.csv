@@ -1,0 +1,158 @@
+cita_id,paciente_id,doctor_id,fecha,hora,especialidad,motivo,estado,duracion_minutos,es_primera_vez,notas
+1000,100,4,2026-03-17,13:30,Dermatología,Erupción en la piel,completada,45,False,Continuar tratamiento actual.
+1001,100,9,2026-07-21,10:00,Medicina General,Dolor abdominal,completada,20,False,
+1002,100,5,2026-09-04,10:30,Ginecología,Revisión de exámenes,programada,60,False,Continuar tratamiento actual.
+1006,101,1,2026-03-09,10:00,Medicina General,Chequeo anual,completada,45,True,
+1007,101,6,2026-03-17,15:00,Ortopedia,Dolor de espalda,completada,30,False,
+1005,101,10,2026-04-09,16:00,Pediatría,Control pediátrico,completada,60,False,
+1003,101,10,2026-05-14,10:30,Pediatría,Control pediátrico,cancelada,20,True,Paciente refiere mejoría desde la última visita.
+1008,101,3,2026-07-31,11:30,Cardiología,Dolor de pecho,completada,15,False,
+1009,101,3,2026-08-12,16:00,Cardiología,Revisión de exámenes,completada,60,True,
+1004,101,3,2026-08-17,09:45,Cardiología,Dolor de pecho,programada,20,True,
+1010,102,8,2026-03-16,09:45,Psicología,Ansiedad y estrés,completada,60,False,
+1015,103,7,2026-06-15,16:30,Oftalmología,Revisión de la vista,completada,45,True,
+1012,103,10,2026-07-14,16:30,Pediatría,Control pediátrico,no_asistio,20,True,
+1016,103,9,2026-07-15,08:15,Medicina General,Dolor abdominal,cancelada,30,True,Referido a especialista.
+1013,103,5,2026-07-27,08:00,Ginecología,Dolor abdominal,completada,60,True,
+1014,103,8,2026-07-28,14:30,Psicología,Problemas de sueño,completada,30,False,Se indica reposo por 3 días.
+1011,103,8,2026-08-01,15:45,Psicología,Ansiedad y estrés,completada,30,False,Se solicita analítica de control.
+1017,104,1,2026-04-11,12:00,Medicina General,Chequeo anual,completada,30,False,
+1020,104,4,2026-04-15,17:45,Dermatología,Revisión de lunares,cancelada,45,False,
+1018,104,6,2026-05-30,15:30,Ortopedia,Dolor de espalda,completada,20,True,
+1019,104,8,2026-07-13,13:30,Psicología,Ansiedad y estrés,completada,45,False,
+1021,106,7,2026-08-04,13:30,Oftalmología,Chequeo anual,completada,45,False,
+1023,107,1,2026-03-23,16:45,Medicina General,Fiebre y malestar,completada,45,False,Se solicita analítica de control.
+1024,107,8,2026-04-20,17:45,Psicología,Problemas de sueño,completada,20,False,Continuar tratamiento actual.
+1026,107,7,2026-04-22,10:15,Oftalmología,Ojo irritado,completada,30,False,
+1027,107,6,2026-05-26,17:00,Ortopedia,Dolor en la rodilla,completada,30,False,Continuar tratamiento actual.
+1025,107,7,2026-07-24,16:00,Oftalmología,Revisión de la vista,completada,30,False,Se solicita analítica de control.
+1022,107,2,2026-07-29,16:00,Pediatría,Control pediátrico,no_asistio,20,False,Continuar tratamiento actual.
+1028,108,7,2026-03-22,08:45,Oftalmología,Ojo irritado,cancelada,30,False,Referido a especialista.
+1029,109,5,2026-05-17,13:30,Ginecología,Chequeo anual,completada,30,False,Se solicita analítica de control.
+1030,109,9,2026-06-05,13:45,Medicina General,Fiebre y malestar,cancelada,45,False,Referido a especialista.
+1031,109,2,2026-07-13,17:15,Pediatría,Vacunación,cancelada,30,True,Continuar tratamiento actual.
+1035,110,2,2026-03-06,17:30,Pediatría,Vacunación,completada,20,False,Continuar tratamiento actual.
+1032,110,4,2026-03-08,08:45,Dermatología,Acné persistente,completada,30,True,Se solicita analítica de control.
+1033,110,1,2026-05-17,17:15,Medicina General,Chequeo anual,completada,45,False,
+1034,110,3,2026-05-20,13:15,Cardiología,Control de presión arterial,completada,15,False,Continuar tratamiento actual.
+1036,110,2,2026-07-16,13:30,Pediatría,Fiebre y malestar,cancelada,45,False,Referido a especialista.
+1037,110,10,2026-07-21,16:15,Pediatría,Vacunación,cancelada,15,False,
+1039,112,2,2026-07-24,08:15,Pediatría,Control pediátrico,completada,30,False,Referido a especialista.
+1038,112,10,2026-09-03,15:30,Pediatría,Vacunación,programada,30,False,Se solicita analítica de control.
+1040,113,9,2026-04-06,10:00,Medicina General,Revisión de exámenes,completada,30,True,
+1042,113,8,2026-04-06,15:00,Psicología,Terapia de seguimiento,completada,30,False,Continuar tratamiento actual.
+1043,113,9,2026-05-19,12:45,Medicina General,Fiebre y malestar,completada,60,False,
+1044,113,7,2026-08-15,12:30,Oftalmología,Ojo irritado,programada,15,True,Continuar tratamiento actual.
+1041,113,7,2026-08-18,12:30,Oftalmología,Ojo irritado,programada,30,False,
+1047,114,7,2026-07-07,13:00,Oftalmología,Ojo irritado,completada,20,False,Se indica reposo por 3 días.
+1045,114,9,2026-07-29,13:00,Medicina General,Chequeo anual,no_asistio,30,False,Se indica reposo por 3 días.
+1046,114,4,2026-08-15,14:30,Dermatología,Erupción en la piel,programada,30,False,Continuar tratamiento actual.
+1048,115,10,2026-03-12,13:00,Pediatría,Vacunación,no_asistio,20,False,
+1049,116,8,2026-03-31,10:00,Psicología,Ansiedad y estrés,completada,20,False,Se solicita analítica de control.
+1053,116,9,2026-05-26,15:15,Medicina General,Chequeo anual,no_asistio,60,True,
+1050,116,5,2026-06-08,10:30,Ginecología,Revisión de exámenes,completada,30,True,Se solicita analítica de control.
+1051,116,10,2026-06-29,11:15,Pediatría,Fiebre y malestar,completada,30,True,
+1052,116,6,2026-07-27,12:15,Ortopedia,Seguimiento post-operatorio,completada,15,False,Continuar tratamiento actual.
+1054,116,9,2026-08-18,16:15,Medicina General,Control de presión arterial,programada,30,False,Se solicita analítica de control.
+1058,118,8,2026-03-06,08:15,Psicología,Terapia de seguimiento,no_asistio,45,False,
+1055,118,6,2026-04-30,10:00,Ortopedia,Esguince de tobillo,completada,45,False,
+1056,118,3,2026-07-18,13:30,Cardiología,Seguimiento post-operatorio,completada,20,True,Se solicita analítica de control.
+1057,118,5,2026-07-23,17:00,Ginecología,Control de embarazo,completada,20,False,Continuar tratamiento actual.
+1060,119,6,2026-03-09,17:15,Ortopedia,Seguimiento post-operatorio,no_asistio,45,False,Se indica reposo por 3 días.
+1059,119,5,2026-07-16,09:30,Ginecología,Chequeo anual,completada,60,False,Paciente refiere mejoría desde la última visita.
+1061,120,4,2026-04-09,08:00,Dermatología,Caída del cabello,cancelada,15,False,Paciente refiere mejoría desde la última visita.
+1062,120,5,2026-04-22,12:30,Ginecología,Revisión de exámenes,completada,20,False,
+1063,120,9,2026-06-26,12:30,Medicina General,Fiebre y malestar,completada,20,False,Se indica reposo por 3 días.
+1065,121,4,2026-03-14,10:30,Dermatología,Acné persistente,cancelada,45,False,
+1066,121,10,2026-07-20,17:00,Pediatría,Chequeo anual,completada,30,False,Paciente refiere mejoría desde la última visita.
+1064,121,1,2026-08-15,12:00,Medicina General,Dolor abdominal,programada,15,False,
+1070,122,4,2026-03-10,11:30,Dermatología,Erupción en la piel,no_asistio,45,False,
+1072,122,9,2026-03-10,12:30,Medicina General,Fiebre y malestar,completada,30,False,Se indica reposo por 3 días.
+1071,122,7,2026-06-22,16:15,Oftalmología,Ojo irritado,completada,60,False,
+1067,122,8,2026-07-10,09:45,Psicología,Terapia de seguimiento,completada,30,False,
+1069,122,3,2026-08-25,12:00,Cardiología,Control de presión arterial,programada,20,True,
+1068,122,3,2026-08-31,17:45,Cardiología,Control de presión arterial,programada,30,False,Continuar tratamiento actual.
+1073,124,3,2026-07-16,12:00,Cardiología,Seguimiento post-operatorio,completada,15,False,
+1074,125,10,2026-07-25,09:30,Pediatría,Vacunación,cancelada,20,True,Continuar tratamiento actual.
+1078,126,1,2026-04-20,15:30,Medicina General,Chequeo anual,completada,30,False,
+1079,126,8,2026-05-09,12:15,Psicología,Problemas de sueño,completada,30,False,
+1075,126,7,2026-05-29,08:00,Oftalmología,Chequeo anual,no_asistio,60,False,Paciente refiere mejoría desde la última visita.
+1080,126,3,2026-06-17,13:30,Cardiología,Control de presión arterial,no_asistio,30,True,
+1077,126,10,2026-07-31,13:45,Pediatría,Chequeo anual,completada,60,False,Se solicita analítica de control.
+1076,126,7,2026-07-31,14:30,Oftalmología,Revisión de la vista,completada,45,False,Paciente refiere mejoría desde la última visita.
+1082,127,7,2026-03-01,17:15,Oftalmología,Ojo irritado,completada,45,False,Paciente refiere mejoría desde la última visita.
+1083,127,5,2026-05-11,10:15,Ginecología,Dolor abdominal,completada,60,False,
+1081,127,7,2026-07-07,16:45,Oftalmología,Chequeo anual,completada,60,False,Referido a especialista.
+1085,127,10,2026-07-25,08:30,Pediatría,Control pediátrico,completada,60,False,Continuar tratamiento actual.
+1084,127,6,2026-08-11,13:45,Ortopedia,Esguince de tobillo,completada,30,False,Continuar tratamiento actual.
+1087,128,9,2026-03-10,16:15,Medicina General,Chequeo anual,completada,20,True,Referido a especialista.
+1091,128,6,2026-03-19,15:30,Ortopedia,Esguince de tobillo,completada,20,False,Referido a especialista.
+1088,128,6,2026-04-22,14:30,Ortopedia,Seguimiento post-operatorio,completada,60,False,Se indica reposo por 3 días.
+1086,128,5,2026-05-17,17:00,Ginecología,Control de embarazo,no_asistio,30,True,Se solicita analítica de control.
+1089,128,3,2026-06-06,10:15,Cardiología,Dolor de pecho,no_asistio,30,True,
+1090,128,4,2026-08-20,10:00,Dermatología,Caída del cabello,programada,30,True,
+1092,130,8,2026-05-14,08:30,Psicología,Terapia de seguimiento,completada,60,False,Se indica reposo por 3 días.
+1093,130,3,2026-06-10,17:45,Cardiología,Control de presión arterial,completada,30,False,
+1096,131,1,2026-03-21,13:45,Medicina General,Control de presión arterial,completada,15,True,
+1094,131,7,2026-05-24,16:00,Oftalmología,Revisión de la vista,completada,30,False,Continuar tratamiento actual.
+1095,131,9,2026-05-27,12:45,Medicina General,Fiebre y malestar,completada,60,True,Se indica reposo por 3 días.
+1099,131,3,2026-06-21,08:00,Cardiología,Control de presión arterial,completada,30,False,Referido a especialista.
+1098,131,10,2026-06-21,10:30,Pediatría,Chequeo anual,completada,60,False,Continuar tratamiento actual.
+1097,131,3,2026-08-27,13:45,Cardiología,Seguimiento post-operatorio,programada,30,False,Referido a especialista.
+1104,132,3,2026-05-06,15:00,Cardiología,Revisión de exámenes,completada,20,False,
+1102,132,8,2026-05-20,08:15,Psicología,Ansiedad y estrés,completada,20,False,Se indica reposo por 3 días.
+1100,132,4,2026-06-17,10:00,Dermatología,Caída del cabello,no_asistio,45,False,Referido a especialista.
+1106,132,2,2026-08-18,11:45,Pediatría,Fiebre y malestar,programada,30,False,Se solicita analítica de control.
+1103,132,4,2026-08-22,11:15,Dermatología,Erupción en la piel,programada,15,True,Continuar tratamiento actual.
+1101,132,10,2026-08-27,09:45,Pediatría,Chequeo anual,programada,45,False,Paciente refiere mejoría desde la última visita.
+1105,132,4,2026-09-02,15:15,Dermatología,Revisión de lunares,programada,30,True,
+1107,133,7,2026-03-13,11:30,Oftalmología,Revisión de la vista,completada,20,False,
+1110,134,10,2026-04-21,11:15,Pediatría,Fiebre y malestar,completada,30,False,Se indica reposo por 3 días.
+1112,134,10,2026-06-12,11:45,Pediatría,Fiebre y malestar,completada,45,False,Continuar tratamiento actual.
+1113,134,2,2026-08-16,08:00,Pediatría,Vacunación,programada,30,False,
+1109,134,8,2026-08-21,16:00,Psicología,Problemas de sueño,programada,30,False,Continuar tratamiento actual.
+1111,134,4,2026-08-31,08:45,Dermatología,Revisión de lunares,programada,60,True,
+1108,134,6,2026-09-02,15:45,Ortopedia,Dolor de espalda,programada,30,True,Se solicita analítica de control.
+1115,136,10,2026-03-22,16:45,Pediatría,Control pediátrico,completada,15,False,
+1116,136,2,2026-06-08,09:30,Pediatría,Vacunación,cancelada,30,False,
+1114,136,2,2026-07-27,11:30,Pediatría,Vacunación,completada,45,True,
+1117,136,10,2026-09-05,09:15,Pediatría,Control pediátrico,programada,45,True,Se solicita analítica de control.
+1118,137,3,2026-03-30,13:00,Cardiología,Seguimiento post-operatorio,completada,30,True,Continuar tratamiento actual.
+1120,137,10,2026-04-05,14:30,Pediatría,Fiebre y malestar,completada,30,True,Continuar tratamiento actual.
+1122,137,7,2026-06-24,13:45,Oftalmología,Chequeo anual,cancelada,30,False,Se indica reposo por 3 días.
+1119,137,1,2026-07-07,12:30,Medicina General,Chequeo anual,completada,30,False,Continuar tratamiento actual.
+1121,137,1,2026-08-14,14:45,Medicina General,Fiebre y malestar,programada,60,False,
+1123,137,5,2026-08-22,17:15,Ginecología,Dolor abdominal,programada,30,False,Se indica reposo por 3 días.
+1124,138,9,2026-07-06,08:45,Medicina General,Chequeo anual,completada,20,True,Continuar tratamiento actual.
+1126,139,6,2026-03-28,14:00,Ortopedia,Esguince de tobillo,completada,45,False,
+1125,139,7,2026-06-05,17:30,Oftalmología,Chequeo anual,completada,30,True,
+1130,140,3,2026-04-08,11:15,Cardiología,Control de presión arterial,completada,60,False,
+1128,140,9,2026-06-04,11:00,Medicina General,Fiebre y malestar,completada,60,True,
+1127,140,8,2026-06-14,08:15,Psicología,Ansiedad y estrés,cancelada,45,True,Se solicita analítica de control.
+1133,140,6,2026-06-28,12:15,Ortopedia,Dolor de espalda,cancelada,30,False,Continuar tratamiento actual.
+1131,140,8,2026-08-06,15:15,Psicología,Terapia de seguimiento,no_asistio,60,False,Paciente refiere mejoría desde la última visita.
+1129,140,4,2026-08-23,08:15,Dermatología,Erupción en la piel,programada,15,False,Referido a especialista.
+1132,140,6,2026-08-30,15:15,Ortopedia,Esguince de tobillo,programada,30,True,
+1136,142,5,2026-03-25,14:15,Ginecología,Chequeo anual,completada,45,False,Continuar tratamiento actual.
+1134,142,6,2026-05-20,09:00,Ortopedia,Seguimiento post-operatorio,completada,60,False,Se solicita analítica de control.
+1135,142,6,2026-07-29,10:30,Ortopedia,Dolor de espalda,completada,45,False,Se indica reposo por 3 días.
+1137,143,1,2026-05-05,08:15,Medicina General,Chequeo anual,completada,30,False,
+1140,144,10,2026-03-17,14:45,Pediatría,Fiebre y malestar,completada,15,True,
+1142,144,1,2026-03-23,13:45,Medicina General,Fiebre y malestar,cancelada,15,False,
+1139,144,8,2026-04-11,08:15,Psicología,Terapia de seguimiento,completada,45,False,Se solicita analítica de control.
+1138,144,8,2026-04-22,17:15,Psicología,Ansiedad y estrés,completada,60,True,
+1143,144,2,2026-07-12,15:30,Pediatría,Fiebre y malestar,completada,30,False,
+1141,144,7,2026-08-11,09:30,Oftalmología,Revisión de la vista,completada,45,False,Se indica reposo por 3 días.
+1148,145,1,2026-03-06,10:15,Medicina General,Revisión de exámenes,no_asistio,30,False,Referido a especialista.
+1147,145,8,2026-04-12,14:00,Psicología,Problemas de sueño,completada,15,True,
+1145,145,4,2026-04-22,11:30,Dermatología,Caída del cabello,cancelada,60,False,
+1150,145,9,2026-05-12,15:30,Medicina General,Revisión de exámenes,no_asistio,20,True,
+1146,145,4,2026-05-17,14:30,Dermatología,Caída del cabello,no_asistio,45,False,
+1144,145,3,2026-07-08,16:30,Cardiología,Seguimiento post-operatorio,no_asistio,45,False,Paciente refiere mejoría desde la última visita.
+1149,145,4,2026-08-07,12:15,Dermatología,Caída del cabello,no_asistio,20,False,Se solicita analítica de control.
+1155,146,9,2026-04-01,15:30,Medicina General,Revisión de exámenes,completada,30,False,Se solicita analítica de control.
+1154,146,9,2026-04-17,13:15,Medicina General,Dolor abdominal,no_asistio,20,True,
+1153,146,5,2026-04-22,15:15,Ginecología,Control de embarazo,completada,60,False,Referido a especialista.
+1152,146,6,2026-06-14,11:30,Ortopedia,Seguimiento post-operatorio,completada,20,False,
+1156,146,2,2026-08-22,15:45,Pediatría,Fiebre y malestar,programada,20,False,
+1151,146,6,2026-09-04,16:30,Ortopedia,Esguince de tobillo,programada,30,False,

@@ -1,0 +1,180 @@
+factura_id,codigo_servicio,descripcion,categoria,cantidad,precio_unitario,subtotal
+5000,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5000,SRV-004,Analítica de sangre,laboratorio,2,950.0,1900.0
+5000,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5001,SRV-005,Perfil lipídico,laboratorio,2,1400.0,2800.0
+5003,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5004,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5004,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5002,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5002,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5005,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5005,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5006,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5006,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5007,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5011,SRV-006,Urocultivo,laboratorio,2,850.0,1700.0
+5009,SRV-005,Perfil lipídico,laboratorio,1,1400.0,1400.0
+5009,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5010,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5010,SRV-005,Perfil lipídico,laboratorio,1,1400.0,1400.0
+5010,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5008,SRV-005,Perfil lipídico,laboratorio,2,1400.0,2800.0
+5012,SRV-004,Analítica de sangre,laboratorio,2,950.0,1900.0
+5013,SRV-006,Urocultivo,laboratorio,2,850.0,1700.0
+5013,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5014,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5015,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5015,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5015,SRV-005,Perfil lipídico,laboratorio,1,1400.0,1400.0
+5016,SRV-004,Analítica de sangre,laboratorio,1,950.0,950.0
+5017,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5017,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5017,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5019,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5020,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5018,SRV-006,Urocultivo,laboratorio,2,850.0,1700.0
+5021,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5025,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5022,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5023,SRV-011,Aplicación de vacuna,procedimiento,1,600.0,600.0
+5023,SRV-006,Urocultivo,laboratorio,2,850.0,1700.0
+5023,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5024,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5026,SRV-006,Urocultivo,laboratorio,2,850.0,1700.0
+5026,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5027,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5028,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5028,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5028,SRV-011,Aplicación de vacuna,procedimiento,1,600.0,600.0
+5029,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5030,SRV-005,Perfil lipídico,laboratorio,1,1400.0,1400.0
+5030,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5030,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5031,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5031,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5031,SRV-006,Urocultivo,laboratorio,1,850.0,850.0
+5032,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5033,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5033,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5034,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5034,SRV-004,Analítica de sangre,laboratorio,1,950.0,950.0
+5035,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5036,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5037,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5037,SRV-011,Aplicación de vacuna,procedimiento,1,600.0,600.0
+5038,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5038,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5038,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5039,SRV-005,Perfil lipídico,laboratorio,1,1400.0,1400.0
+5040,SRV-004,Analítica de sangre,laboratorio,1,950.0,950.0
+5040,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5041,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5044,SRV-006,Urocultivo,laboratorio,2,850.0,1700.0
+5044,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5043,SRV-005,Perfil lipídico,laboratorio,1,1400.0,1400.0
+5042,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5042,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5042,SRV-005,Perfil lipídico,laboratorio,2,1400.0,2800.0
+5045,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5048,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5049,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5049,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5047,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5047,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5047,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5046,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5051,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5051,SRV-005,Perfil lipídico,laboratorio,2,1400.0,2800.0
+5052,SRV-011,Aplicación de vacuna,procedimiento,1,600.0,600.0
+5052,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5052,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5050,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5050,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5054,SRV-011,Aplicación de vacuna,procedimiento,1,600.0,600.0
+5054,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5054,SRV-004,Analítica de sangre,laboratorio,1,950.0,950.0
+5053,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5053,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5055,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5057,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5057,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5057,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5056,SRV-004,Analítica de sangre,laboratorio,2,950.0,1900.0
+5056,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5056,SRV-006,Urocultivo,laboratorio,1,850.0,850.0
+5058,SRV-011,Aplicación de vacuna,procedimiento,1,600.0,600.0
+5058,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5058,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5059,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5059,SRV-011,Aplicación de vacuna,procedimiento,1,600.0,600.0
+5062,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5062,SRV-004,Analítica de sangre,laboratorio,2,950.0,1900.0
+5062,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5060,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5061,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5061,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5064,SRV-005,Perfil lipídico,laboratorio,1,1400.0,1400.0
+5064,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5063,SRV-011,Aplicación de vacuna,procedimiento,1,600.0,600.0
+5063,SRV-005,Perfil lipídico,laboratorio,2,1400.0,2800.0
+5066,SRV-006,Urocultivo,laboratorio,1,850.0,850.0
+5066,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5066,SRV-004,Analítica de sangre,laboratorio,1,950.0,950.0
+5065,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5065,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5065,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5067,SRV-004,Analítica de sangre,laboratorio,1,950.0,950.0
+5067,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5067,SRV-005,Perfil lipídico,laboratorio,1,1400.0,1400.0
+5068,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5068,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5068,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5069,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5071,SRV-005,Perfil lipídico,laboratorio,2,1400.0,2800.0
+5070,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5070,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5070,SRV-004,Analítica de sangre,laboratorio,1,950.0,950.0
+5072,SRV-004,Analítica de sangre,laboratorio,1,950.0,950.0
+5074,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5074,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5074,SRV-005,Perfil lipídico,laboratorio,2,1400.0,2800.0
+5073,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5073,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5075,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5075,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5075,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5077,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5076,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5079,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5078,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5078,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5082,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5082,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5082,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5080,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5080,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5080,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5081,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5083,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5086,SRV-004,Analítica de sangre,laboratorio,2,950.0,1900.0
+5086,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5086,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5085,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5085,SRV-012,Terapia psicológica,terapia,1,1800.0,1800.0
+5085,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5084,SRV-008,Sonografía abdominal,imagenes,1,3200.0,3200.0
+5088,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5088,SRV-004,Analítica de sangre,laboratorio,2,950.0,1900.0
+5088,SRV-009,Electrocardiograma,procedimiento,1,2600.0,2600.0
+5087,SRV-001,Consulta general,consulta,1,1200.0,1200.0
+5087,SRV-011,Aplicación de vacuna,procedimiento,1,600.0,600.0
+5087,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5089,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5092,SRV-002,Consulta especializada,consulta,1,2500.0,2500.0
+5092,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5091,SRV-010,Curación de herida,procedimiento,1,700.0,700.0
+5091,SRV-006,Urocultivo,laboratorio,1,850.0,850.0
+5091,SRV-003,Chequeo de rutina,consulta,1,1800.0,1800.0
+5090,SRV-007,Radiografía,imagenes,1,2100.0,2100.0
+5090,SRV-006,Urocultivo,laboratorio,2,850.0,1700.0
